@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+experiments/
+models/
+source-papers/
+*.safetensors
+*.gguf
+*.docx
+*.pdf
+*.jsonl
+.env
+*.key
+*.log

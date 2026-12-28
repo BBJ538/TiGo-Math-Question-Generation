@@ -1,0 +1,11 @@
+torch
+transformers
+peft
+accelerate
+bitsandbytes
+tokenizers
+safetensors
+sympy
+numpy
+jinja2
+requests
