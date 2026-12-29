@@ -2,7 +2,7 @@
 import json,hashlib,re,collections
 from pathlib import Path
 from experiment_v013 import OUT
-BASE=Path(__file__).resolve().parents[1]/'source-papers'
+BASE=Path('C:/Users/LOCAL_USER/Desktop')
 FOLDERS=['长沙中考数学2015-2018','湖北中考数学近五年']
 CODE={'长沙':'CS','武汉':'WH','黄冈':'HG','襄阳':'XY'}
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -47,4 +47,3 @@ def papers():
 if __name__=='__main__':
     rows=papers()
     put(OUT/'raw.jsonl',dump(rows))
-

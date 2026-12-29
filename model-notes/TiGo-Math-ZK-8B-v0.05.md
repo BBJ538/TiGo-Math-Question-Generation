@@ -26,5 +26,4 @@ language:
 .\.venv\Scripts\python.exe -B -u -X utf8 scripts\compare_v005.py --group v005 --prompt "中考数学｜解答题｜难度 4/5｜考点：二次函数与三角形面积最值。请设计一道综合题，附答案和解析。"
 ~~~
 
-[数据构建与试训记录](../../../reports/v0.05数据构建.md) · [训练记录](../../../experiments/hunan_v005/same_budget_120x3/train.json) · [24 条小测](../../../reports/v0.05小测集.md)
-
+[数据构建与试训记录](../reports/v0.05数据构建.md) · 训练记录（本地材料未公开，原路径 `../../../experiments/hunan_v005/same_budget_120x3/train.json`） · [24 条小测](../reports/v0.05小测集.md)

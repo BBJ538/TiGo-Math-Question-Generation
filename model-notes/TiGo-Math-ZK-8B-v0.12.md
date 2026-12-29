@@ -21,5 +21,4 @@ language:
 
 纯模型仍可能生成错误的二次函数、面积公式和推导。模型的原创程度与试题难度均未经外部评定，使用前必须核题。程序协同生成是另一项单独的实验。
 
-[逐题评测](../../../reports/v0.12试训与对照.md) · [训练记录](../../../experiments/hunan_v012/train.json) · [训练数据清单](../../../data/v012/manifest.json)
-
+[逐题评测](../reports/v0.12试训与对照.md) · 训练记录（本地材料未公开，原路径 `../../../experiments/hunan_v012/train.json`） · 训练数据清单（本地材料未公开，原路径 `../../../data/v012/manifest.json`）

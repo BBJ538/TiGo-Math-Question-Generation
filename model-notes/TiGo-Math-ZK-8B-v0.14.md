@@ -21,5 +21,4 @@ language:
 .\.venv\Scripts\python.exe -B -u -X utf8 scripts\experiment_v014.py ask "请设计一道初中租车应用题，给出题目、答案和计算过程，并代回验算。"
 ~~~
 
-[四版对照](../../../reports/v0.14试训与对照.md) · [数据说明](../../../reports/v0.14数据与训练.md) · [训练记录](../../../experiments/hunan_v014/train.json)
-
+[四版对照](../reports/v0.14试训与对照.md) · [数据说明](../reports/v0.14数据与训练.md) · 训练记录（本地材料未公开，原路径 `../../../experiments/hunan_v014/train.json`）

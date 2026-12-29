@@ -21,5 +21,4 @@ adapter_model.safetensors 供 PEFT 使用，TiGo-v0.15-f32.gguf 临时挂载于�
 
 试题需独立复核数学、题型和数据约束，模型给出的来源或难度不具有认证效力。
 
-[五版对照](../../../reports/v0.15试训与对照.md) · [控制实验](../../../reports/v0.15控制实验.md) · [训练日志](../../../experiments/hunan_v015/train.json)
-
+[五版对照](../reports/v0.15试训与对照.md) · [控制实验](../reports/v0.15控制实验.md) · 训练日志（本地材料未公开，原路径 `../../../experiments/hunan_v015/train.json`）

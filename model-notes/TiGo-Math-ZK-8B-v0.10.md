@@ -11,7 +11,8 @@ language:
 
 # TiGo 数学命题 8B v0.10（judge 侧支）
 
-> 数据集已回退：本适配器由含 wellposed/contradict/trim 的 421 条数据训出（train sha 21a85c21…），恢复 v0.09 基线后该数据集不再在 data/v005 中；权重与记录保留，复现见 eports/v0.10试训与对照.md 顶部说明。
+> 数据集已回退：本适配器由含 wellposed/contradict/trim 的 421 条数据训出（train sha 21a85c21…），恢复 v0.09 基线后该数据集不再在 data/v005 中；权重与记录保留，复现见
+eports/v0.10试训与对照.md 顶部说明。
 
 第七版，按「正确/错误配对、答案先行、程序验算、题干与多余输出配对、程序构造样本」五条加数据。新增 `wellposed`（判可解）、`contradict`（判条件矛盾）、`trim`（只留题干）三种任务；数据 524 条候选、训练 421、验证 67、17 种任务类型。
 
@@ -27,5 +28,4 @@ language:
 .\.venv\Scripts\python.exe -B -u -X utf8 scripts\compare_v005.py --group v010 --prompt "中考数学｜解答题｜难度 4/5｜考点：二次函数与三角形面积最值。请设计一道综合题，附答案和解析。"
 ~~~
 
-[试训与对照](../../../reports/v0.10试训与对照.md) · [训练记录](../../../experiments/hunan_v005/judge_421x1/train.json) · [数据构建](../../../reports/v0.05数据构建.md)
-
+[试训与对照](../reports/v0.10试训与对照.md) · 训练记录（本地材料未公开，原路径 `../../../experiments/hunan_v005/judge_421x1/train.json`） · [数据构建](../reports/v0.05数据构建.md)

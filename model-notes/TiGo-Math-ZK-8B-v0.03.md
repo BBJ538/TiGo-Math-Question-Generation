@@ -21,5 +21,4 @@ tags:
 
 QLoRA 训练 3 轮，累计 39 次参数更新，学习率 0.0001，种子 2023。36 层的 q_proj 和 v_proj 接入秩 16、alpha 32、dropout 0.05 的 LoRA，共 7,667,712 个可训练参数。导出时逐个核对全部 144 个矩阵与 PEFT 权重相同。
 
-[命题测试与限制](../../../reports/v0.03命题对比.md) · [本机推理命令](../../../README.md) · [训练记录](../../../experiments/hunan_v003/train.json)
-
+[命题测试与限制](../reports/v0.03命题对比.md) · [本机推理命令](../README.md) · 训练记录（本地材料未公开，原路径 `../../../experiments/hunan_v003/train.json`）

@@ -24,5 +24,4 @@ language:
 .\.venv\Scripts\python.exe -B -u -X utf8 scripts\compare_v004.py --group v004 --prompt "请编一道初中数学单选题，考查一元二次方程的根，给出四个选项、答案和解析。"
 ~~~
 
-[数据、训练与测试](../../../reports/v0.04数据与试训.md) · [训练记录](../../../experiments/hunan_v004/train.json)
-
+[数据、训练与测试](../reports/v0.04数据与试训.md) · 训练记录（本地材料未公开，原路径 `../../../experiments/hunan_v004/train.json`）
