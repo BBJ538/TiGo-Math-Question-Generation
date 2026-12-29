@@ -88,17 +88,6 @@ T 为连续文字指令，G 为分段指令。完整的历史调度入口为 scr
 
 依次输出主计分与逐题记录、多样性与程序贡献复查、自由命题评分及归档核验。自由文本的 P/F 逐题判语属于人工审核输入，报告脚本本身不会自动完成所有数学判断。公开报告中的本地路径标记说明了缺少的证据。
 
-## 可选 DeepSeek 辅助
-
-现有实现使用 Windows 凭据管理器和指定中转。运行配置命令后按终端提示输入模型和密钥。
-
-```powershell
-.\.venv\Scripts\python.exe -X utf8 scripts/deepseek_gateway.py setup
-.\.venv\Scripts\python.exe -X utf8 scripts/deepseek_gateway.py check
-.\.venv\Scripts\python.exe -X utf8 scripts/deepseek_gateway.py test
-```
-
-中转为 https://maas.qianwenaiapi.com/compatible-mode/v1，教师脚本中固定的历史模型 ID 为 deepseek-v4.1-flash-1214。平台可用性和路由需要实际验证。研究脚本可能校验固定接口及模型，改用其他配置应同步修改约束并重新记录实验设置。API 密钥不要写进代码、训练样本或报告。
 
 ## 常见阻塞
 
@@ -108,7 +97,6 @@ T 为连续文字指令，G 为分段指令。完整的历史调度入口为 scr
 |哈希断言失败|检查文件版本、发布副本与原件差异，不跳过断言|
 |找不到基座或适配器|核对脚本配置与本地目录，版本说明不是权重下载|
 |显存不足|检查其他 GPU 进程、上下文及批量，并为参数变更建立新实验|
-|凭据读取失败|使用保存配置时的 Windows 用户重新配置|
 |同样脚本不产生新输出|检查是否命中缓存或已有冻结结果|
 
 ## 进一步研究
